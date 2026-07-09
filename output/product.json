@@ -1,0 +1,93 @@
+{
+  "url": "https://us-store.msi.com/Motherboards/Intel-Platform-Motherboard/INTEL-Z890/MAG-Z890-TOMAHAWK-WIFI",
+  "item_id": "2373",
+  "title": "MAG Z890 TOMAHAWK WIFI",
+  "brand": "MSI",
+  "product_category": "Home > Motherboards > INTEL PLATFORM > Intel Z890",
+  "category_tree": [
+    {
+      "name": "Home",
+      "url": "https://us-store.msi.com/"
+    },
+    {
+      "name": "Motherboards",
+      "url": "https://us-store.msi.com/Motherboards"
+    },
+    {
+      "name": "INTEL PLATFORM",
+      "url": "https://us-store.msi.com/Motherboards/Intel-Platform-Motherboard"
+    },
+    {
+      "name": "Intel Z890",
+      "url": "https://us-store.msi.com/Motherboards/Intel-Platform-Motherboard/INTEL-Z890"
+    }
+  ],
+  "description": "Unite as One The MAG Z890 TOMAHAWK WIFI Intel LGA 1851 gaming motherboard delivers cutting-edge connectivity, including Wi-Fi 7, 5G LAN, Thunderbolt 4, PCIe 5.0, and M.2 Gen5. Designed for AI-PCs and EZ DIY, it’s an ideal Z890 ATX motherboard for Intel Core Ultra CPU.",
+  "price": 259.99,
+  "sale_price": 239.99,
+  "availability": "in_stock",
+  "image_url": "https://asset-us-store.msi.com/image/cache/catalog/Pd_page/Motherboard/2024/Z890TOMAHAWKWIFI/Z890TOMAHAWKWIFI-1-1024x1024.png",
+  "additional_image_urls": [
+    "https://asset-us-store.msi.com/image/cache/catalog/Pd_page/Motherboard/2024/Z890TOMAHAWKWIFI/Z890TOMAHAWKWIFI-2-1024x1024.png",
+    "https://asset-us-store.msi.com/image/cache/catalog/Pd_page/Motherboard/2024/Z890TOMAHAWKWIFI/Z890TOMAHAWKWIFI-3-1024x1024.png",
+    "https://asset-us-store.msi.com/image/cache/catalog/Pd_page/Motherboard/2024/Z890TOMAHAWKWIFI/Z890TOMAHAWKWIFI-4-1024x1024.png",
+    "https://asset-us-store.msi.com/image/cache/catalog/Pd_page/Motherboard/2024/Z890TOMAHAWKWIFI/Z890TOMAHAWKWIFI-5-1024x1024.png",
+    "https://asset-us-store.msi.com/image/cache/catalog/Pd_page/Motherboard/2024/Z890TOMAHAWKWIFI/Z890TOMAHAWKWIFI-6-1024x1024.png",
+    "https://asset-us-store.msi.com/image/cache/catalog/Pd_page/Motherboard/2024/Z890TOMAHAWKWIFI/Z890TOMAHAWKWIFI-7-1024x1024.png"
+  ],
+  "specs": [
+    {
+      "name": "OPERATING SYSTEM",
+      "value": "Support for Windows® 11 64-bit"
+    },
+    {
+      "name": "Manufacturer Number",
+      "value": "MAG Z890 TOMAHAWK WIFI"
+    },
+    {
+      "name": "Product Condition",
+      "value": "New"
+    },
+    {
+      "name": "CPU",
+      "value": "Supports Intel® Core™ Ultra Processors (Series 2)\nLGA 1851"
+    },
+    {
+      "name": "Chipset",
+      "value": "INTEL Z890 Chipset"
+    },
+    {
+      "name": "CPU Socket",
+      "value": "LGA 1851"
+    },
+    {
+      "name": "Form Factor",
+      "value": "ATX Form Factor"
+    },
+    {
+      "name": "Memory",
+      "value": "4x DDR5 UDIMM, Maximum Memory Capacity 256GB\nMemory Support 9200 - 6400 (OC) MT/s / 6400 - 4800 (JEDEC) MT/s\nMax. overclocking frequency:\n1DPC 1R Max speed up to 9200+ MT/s\n1DPC 2R Max speed up to 7200+ MT/s\n2DPC 1R Max speed up to 4800+ MT/s\n2DPC 2R Max speed up to 4800+ MT/s\n\nSupports Intel® POR Speed and JEDEC Speed\nSupports Memory Overclocking and Intel® XMP 3.0\nSupports Dual-Controller Dual-Channel mode\nSupports Non-ECC, Un-buffered memory\nSupports CUDIMM"
+    },
+    {
+      "name": "LAN",
+      "value": "Intel® Killer™ E5000 5Gbps LAN"
+    },
+    {
+      "name": "Wireless LAN",
+      "value": "Intel® Killer™ BE1750x Wi-Fi 7\nThe Wireless module is pre-installed in the M.2 (Key-E) slot\nSupports MU-MIMO TX/RX, 2.4GHz / 5GHz / 6GHz* (320MHz) up to 5.8Gbps\nSupports 802.11 a/ b/ g/ n/ ac/ ax/ be"
+    },
+    {
+      "name": "Bluetooth",
+      "value": "Supports Bluetooth® 5.4**, MLO, 4KQAM\n 6GHz band support may depend on every country’s regulations and Wi-Fi 7 will be ready in Windows 11 SV3.\nThe Bluetooth version may be updated, please refer to the Wi-Fi chipset vendor's website for details. Bluetooth 5.4 support schedule depends on MSFT Windows 11 plan."
+    },
+    {
+      "name": "Audio",
+      "value": "Realtek® ALC1220P Codec\n7.1-Channel High Definition Audio\nSupports S/PDIF output"
+    }
+  ],
+  "star_rating": null,
+  "review_count": null,
+  "gtin": null,
+  "mpn": "MAG Z890 TOMAHAWK WIFI",
+  "scraped_at": "2026-07-09T15:48:47.960Z"
+}
